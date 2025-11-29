@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Products - MyShop</title>
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="logo">
+            <h1>MyShop</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" class="active">Products</a></li>
+                <li><a href="laptop.html">Laptops</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="#" id="profile-link">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Electronics Collection</h2>
+            <p>Discover the latest electronic devices at unbeatable prices</p>
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>Shop by Categories</h2>
+        <div class="categories-grid">
+
+            <div class="category-card">
+                <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSp8RWI3qNTRJyjSt-FrKIFMbGuZXEX9XTNfW5uDp-bDnfWzGVpfbJiEGmkFVgE8WLZdgc4uL_3YmH7n56bNjpB81MGNQjgmXCi2a14n00rs2JACk-WZDDvQw" alt="Smartphones">
+                <p>Smartphones</p>
+            </div>
+
+            <a href="laptop.html" class="category-link">
+                <div class="category-card">
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQI3MvaZftfLqVUIAI27T2TloSujTRFdkhBauKIoSXbaW4DNsDm20HitYPKrh5LBcfxErlEgbh3QFBBnyGeMV7KbOANobptjqvZ-5pezUhXQUkS8dRbDdbvLA" alt="Laptops">
+                    <p>Laptops</p>
+                </div>
+            </a>
+
+            <div class="category-card">
+                <img src="https://assets.myntassets.com/w_200,q_30,dpr_3,fl_progressive,f_webp/assets/images/2025/SEPTEMBER/17/Ox5h9V8B_4eef5884885342bb8dee5b2be9108756.jpg" alt="Smart Watches">
+                <p>Smart Watches</p>
+            </div>
+
+            <div class="category-card">
+                <img src="https://assets.myntassets.com/dpr_1.5,q_30,w_400,c_limit,fl_progressive/assets/images/2025/JULY/30/EA7AcMUK_71d8d2941dfa4342a412402a86982cbe.jpg" alt="Headphones">
+                <p>Headphones</p>
+            </div>
+
+            <div class="category-card">
+                <img src="https://www.adorama.com/alc/wp-content/uploads/2021/04/photography-camera-types-feature.jpg" alt="Cameras">
+                <p>Cameras</p>
+            </div>
+
+            <div class="category-card">
+                <img src="https://pngimg.com/uploads/tv/tv_PNG39232.png" alt="TV">
+                <p>Smart TVs</p>
+            </div>
+
+            <div class="category-card">
+                <img src="https://etimg.etb2bimg.com/thumb/msid-94146979,width-1200,height-900,resizemode-4/.jpg" alt="Home Appliances">
+                <p>Home Appliances</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="filter-group">
+                <label for="category">Category:</label>
+                <select id="category">
+                    <option>All Categories</option>
+                    <option>Smartphones</option>
+                    <option>Laptops</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="brand">Brand:</label>
+                <select id="brand">
+                    <option>All Brands</option>
+                    <option>Apple</option>
+                    <option>Samsung</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="price">Price Range:</label>
+                <select id="price">
+                    <option>All Prices</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="sort">Sort By:</label>
+                <select id="sort">
+                    <option>Price: Low to High</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-category">
+        <h2>Mobiles</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="https://toppng.com/uploads/preview/titanium-iphone-15-pro-series-png-11695078001swsv99nvl6.webp" alt="iPhone 15 Pro">
+                <h3>iPhone 15 Pro</h3>
+                <p class="product-price">$999.99</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXJ3frGDMP2kPL8T8AMEanAUmF_ev_ZR29Iw&s" alt="Samsung S23">
+                <h3>Samsung S23 Ultra</h3>
+                <p class="product-price">$849.99</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-category">
+        <h2>Laptops</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://rukminim2.flixcart.com/image/480/480/computer/n/a/v/sony-vaio-notebook-e1411a-original-imadkry24urjrzqk.jpeg?q=90" alt="Sony Laptop">
+                <h3>Sony VAIO Laptop</h3>
+                <p class="product-price">$1299.00</p>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvGlkpUZN7lPzFsTTzrJ7btW93Mk7YkV7aDg&s" alt="MacBook">
+                <h3>MacBook Pro M2</h3>
+                <p class="product-price">$1999.00</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-page">
+        <h2>All Electronics</h2>
+        <div class="product-grid">
+            </div>
+
+        <div class="pagination">
+            <button class="btn">Previous</button>
+            <button class="btn page-btn active">1</button>
+            <button class="btn page-btn">2</button>
+            <button class="btn page-btn">3</button>
+            <button class="btn">Next</button>
+        </div>
+    </section>
+
+    <footer>
+        <center><p>© 2025 MyShop. All Rights Reserved.</p></center>
+    </footer>
+<script>
+    let user = localstorage.getItem("loginUser");
+
+    if (user) {
+        document.getElementById("user-display").innerText = "Welcome," + user; 
+    }
+</script>
+</body>
+</html>

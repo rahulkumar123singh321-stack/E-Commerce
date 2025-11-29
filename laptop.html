@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptops - MyShop</title>
+    <link rel="stylesheet" href="laptop.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="logo">
+            <h1>MyShop</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="#" class="active">Laptops</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Deals</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="#" id="profile-link">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Premium Laptop Selection</h2>
+            <p>Find the perfect laptop for work, gaming, and everything in between.</p>
+        </div>
+    </section>
+
+    <section class="filter-section">
+        <div class="filter-container">
+            <div class="filter-group">
+                <label for="brand">Brand:</label>
+                <select id="brand">
+                    <option>All Brands</option>
+                    <option>Apple</option>
+                    <option>Sony</option>
+                    <option>Dell</option>
+                    <option>HP</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="price">Price Range:</label>
+                <select id="price">
+                    <option>All Prices</option>
+                    <option>$0 - $500</option>
+                    <option>$500 - $1000</option>
+                    <option>$1000+</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="sort">Sort By:</label>
+                <select id="sort">
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-page">
+        <h2>All Laptops</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div class="product-badge">Top Rated</div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvGlkpUZN7lPzFsTTzrJ7btW93Mk7YkV7aDg&s" alt="MacBook Pro M2">
+                <h3>MacBook Pro M2</h3>
+                <p class="product-price">$1999.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://rukminim2.flixcart.com/image/480/480/computer/n/a/v/sony-vaio-notebook-e1411a-original-imadkry24urjrzqk.jpeg?q=90" alt="Sony Laptop">
+                <h3>Sony VAIO Laptop</h3>
+                <p class="product-price">$1299.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://exceldisc.com/_next/image?url=https%3A%2F%2Fapiv2.exceldisc.com%2Fmedia%2F40965%2Fdell-xps-15-9500-laptop-10th-gen-i7-10750h-16gb.PNG&w=3840&q=75" alt="Dell XPS 15">
+                <h3>Dell XPS 15</h3>
+                <p class="product-price">$1799.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="https://images-cdn.ubuy.co.in/634ea45745ed0860dc58d75b-dell-xps-15-9510-laptop-2021.jpg" alt="HP Spectre x360">
+                <h3>HP Spectre x360</h3>
+                <p class="product-price">$1450.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://bsmedia.business-standard.com/_media/bs/img/article/2017-10/26/full/1509031449-133.jpg?im=FeatureCrop,size=(826,465)" alt="Acer Nitro 5">
+                <h3>Acer Nitro 5 (Gaming)</h3>
+                <p class="product-price">$950.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://sm.pcmag.com/t/pcmag_me/review/d/dell-xps-1/dell-xps-15-9530-2023_tdg5.1200.jpg" alt="Lenovo ThinkPad">
+                <h3>Lenovo ThinkPad T14</h3>
+                <p class="product-price">$1100.99</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+        </div>
+
+        <div class="pagination">
+            <button class="btn">Previous</button>
+            <button class="btn page-btn active">1</button>
+            <button class="btn page-btn">2</button>
+            <button class="btn page-btn">3</button>
+            <button class="btn">Next</button>
+        </div>
+    </section>
+
+    <footer>
+        <center><p>© 2025 MyShop. All Rights Reserved.</p></center>
+    </footer>
+
+</body>
+</html>

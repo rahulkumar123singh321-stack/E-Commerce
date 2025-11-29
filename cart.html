@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - MyShop</title>
+  <link rel="stylesheet" href="product.css">
+  <style>
+    .cart-section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .cart-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .cart-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .cart-items {
+      flex: 2;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+
+    .cart-item img {
+      width: 100px;
+      height: auto;
+      margin-right: 20px;
+      border-radius: 8px;
+    }
+
+    .cart-details {
+      flex: 1;
+    }
+
+    .cart-details h4 {
+      margin: 0;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .cart-details p {
+      margin: 5px 0;
+      color: #777;
+    }
+
+    .quantity-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quantity-control button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .quantity-control button:hover {
+      background: #0056b3;
+    }
+
+    .cart-price {
+      font-weight: bold;
+      color: #333;
+      font-size: 16px;
+    }
+
+    .remove-btn {
+      background: none;
+      color: #dc3545;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .remove-btn:hover {
+      text-decoration: underline;
+    }
+
+    .order-summary {
+      flex: 1;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      height: fit-content;
+    }
+
+    .order-summary h3 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 16px;
+      color: #555;
+    }
+
+    .summary-total {
+      font-weight: bold;
+      font-size: 18px;
+      border-top: 1px solid #eee;
+      padding-top: 10px;
+      margin-top: 10px;
+    }
+
+    .checkout-btn {
+      width: 100%;
+      background: #28a745;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .checkout-btn:hover {
+      background: #218838;
+    }
+
+    footer {
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+      <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="logo">
+      <h1>MyShop</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#" class="active">Cart</a></li>
+        <li><a href="#" id="profile-link">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-section">
+    <h2>My Shopping Cart</h2>
+    <div class="cart-container">
+
+      <!-- Cart Items -->
+      <div class="cart-items">
+        <div class="cart-item">
+          <img src="https://toppng.com/uploads/preview/titanium-iphone-15-pro-series-png-11695078001swsv99nvl6.webp" alt="iPhone 15 Pro">
+          <div class="cart-details">
+            <h4>iPhone 15 Pro</h4>
+            <p>$999.99</p>
+            <div class="quantity-control">
+              <button>-</button>
+              <span>1</span>
+              <button>+</button>
+            </div>
+          </div>
+          <p class="cart-price">$999.99</p>
+          <button class="remove-btn">Remove</button>
+        </div>
+
+        <div class="cart-item">
+          <img src="https://shopatsc.com/cdn/shop/products/2500x2500_Black_3.jpg?v=1694415813" alt="Sony Headphones">
+          <div class="cart-details">
+            <h4>Sony WH-1000XM5</h4>
+            <p>$349.99</p>
+            <div class="quantity-control">
+              <button>-</button>
+              <span>2</span>
+              <button>+</button>
+            </div>
+          </div>
+          <p class="cart-price">$999.99</p>
+          <button class="remove-btn">Remove</button>
+        </div>
